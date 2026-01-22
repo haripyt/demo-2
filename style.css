@@ -1,0 +1,25 @@
+
+       p{                                /*element zelector*/
+         color:violet;
+         text-align: right;
+       }
+       ul{
+         text-align: center;
+       }
+       .vybhav{                            /*clazz zelector*/
+        text-align: left;
+        color: blue;
+       }
+       #zurezh{                                  /*id zelector*/  
+        text-align: center;
+        color: orangered;
+       }
+
+      *{                                    /*univerzal zelector*/  
+
+   
+        margin-left: 200px;
+      }
+
+       
+
